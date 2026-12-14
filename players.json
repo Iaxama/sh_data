@@ -125,7 +125,11 @@
     "id": "93c5af65-627d-4b0e-86a5-f1f4f491b38e",
     "name": "Miriam",
     "avatar_path": "assets/avatars/1564463b848b1426.jpg",
-    "avatar_crop": null,
+    "avatar_crop": {
+      "zoom": 1.05,
+      "x": -7,
+      "y": 0
+    },
     "avatar_full_path": "assets/avatars/4fa8982208a26621.png",
     "retired": false
   },
